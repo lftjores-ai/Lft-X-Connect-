@@ -55,7 +55,7 @@
 </head>
 <body>
   <h1>Choisis ton abonnement</h1>
-[14/01 à 22:47] ChatGPT: <form id="tarifForm">
+  <form id="tarifForm">
     <div class="tarif-box">
       <label>
         <input type="radio" name="tarif" value="journalier" required />
@@ -85,7 +85,8 @@
       e.preventDefault();
       const tarifChoisi = document.querySelector('input[name="tarif"]:checked').value;
       localStorage.setItem("tarifChoisi", tarifChoisi);
-      window.location.href = "acces.html"; // Redirection vers le fichier de paiement renommé
+      // Redirection vers la page de paiement avec accent
+      window.location.href = "accès.html";
     });
   </script>
 </body>
